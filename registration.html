@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f1f5f9;
+      color: #1e293b;
+      margin: 0;
+      padding: 32px 16px;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      text-align: center;
+      color: #1e3a8a;
+      margin-bottom: 6px;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #475569;
+      margin-top: 0;
+      margin-bottom: 24px;
+    }
+
+    .card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      padding: 24px;
+      margin-bottom: 28px;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+    }
+
+    h2 {
+      margin-top: 0;
+      color: #0f172a;
+      font-size: 1.25rem;
+      border-bottom: 2px solid #e2e8f0;
+      padding-bottom: 8px;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    label.field-label {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 6px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    input[type="date"],
+    select {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #94a3b8;
+      border-radius: 6px;
+      font-size: 1rem;
+    }
+
+    input:focus,
+    select:focus {
+      outline: none;
+      border-color: #2563eb;
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+    }
+
+    .radio-group {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      padding: 4px 0;
+    }
+
+    .radio-group label {
+      font-weight: normal;
+      cursor: pointer;
+    }
+
+    .button-row {
+      display: flex;
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    button {
+      padding: 10px 22px;
+      border: none;
+      border-radius: 6px;
+      font-size: 1rem;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    button[type="submit"] {
+      background-color: #1d4ed8;
+      color: #ffffff;
+    }
+
+    button[type="submit"]:hover {
+      background-color: #1e40af;
+    }
+
+    button[type="reset"] {
+      background-color: #e2e8f0;
+      color: #1e293b;
+    }
+
+    button[type="reset"]:hover {
+      background-color: #cbd5e1;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 12px;
+    }
+
+    th, td {
+      border: 1px solid #cbd5e1;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #1e3a8a;
+      color: #ffffff;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f8fafc;
+    }
+
+    .back-link {
+      text-align: center;
+      margin-top: 12px;
+    }
+
+    .back-link a {
+      color: #1d4ed8;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .back-link a:hover {
+      text-decoration: underline;
+    }
+
+    .note {
+      font-size: 0.9rem;
+      color: #0f766e;
+      margin-top: 12px;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Student Registration Form</h1>
+    <p class="subtitle">Task 2 &ndash; Advanced HTML (Form &amp; Table) &bull; Rungta International Skills University</p>
+
+    <!-- Registration Form -->
+    <div class="card">
+      <h2>Register a New Student</h2>
+      <form id="registrationForm" action="#" method="post">
+        <div class="form-group">
+          <label class="field-label" for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+        </div>
+
+        <div class="form-group">
+          <label class="field-label" for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="example@email.com" required>
+        </div>
+
+        <div class="form-group">
+          <label class="field-label" for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" placeholder="Enter 10-digit phone number" pattern="[0-9]{10}" required>
+        </div>
+
+        <div class="form-group">
+          <label class="field-label" for="dob">Date of Birth</label>
+          <input type="date" id="dob" name="dob" required>
+        </div>
+
+        <div class="form-group">
+          <label class="field-label">Gender</label>
+          <div class="radio-group">
+            <label><input type="radio" name="gender" value="Male" required> Male</label>
+            <label><input type="radio" name="gender" value="Female"> Female</label>
+            <label><input type="radio" name="gender" value="Other"> Other</label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="field-label" for="course">Select Course</label>
+          <select id="course" name="course" required>
+            <option value="">-- Choose a course --</option>
+            <option value="B.Tech CSE (AI-ML)">B.Tech CSE (AI-ML)</option>
+            <option value="B.Tech CSE">B.Tech Computer Science</option>
+            <option value="BCA">BCA (Bachelor of Computer Applications)</option>
+            <option value="B.Sc Data Science">B.Sc Data Science</option>
+            <option value="MCA">MCA (Master of Computer Applications)</option>
+          </select>
+        </div>
+
+        <div class="button-row">
+          <button type="submit">Submit</button>
+          <button type="reset">Reset</button>
+        </div>
+        <p id="formMessage" class="note"></p>
+      </form>
+    </div>
+
+    <!-- Students Table -->
+    <div class="card">
+      <h2>Registered Students List</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Student Name</th>
+            <th>Roll Number / ERP</th>
+            <th>Course</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Tannu Priya</td>
+            <td>RU-26-01467</td>
+            <td>B.Tech CSE (AI-ML)</td>
+          </tr>
+          <tr>
+            <td>Anjali Kumari</td>
+            <td>RU-26-01468</td>
+            <td>BCA</td>
+          </tr>
+          <tr>
+            <td>Rahul Sharma</td>
+            <td>RU-26-01469</td>
+            <td>B.Sc Data Science</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="back-link"><a href="../index.html">&larr; Back to Lab Record Home</a></p>
+  </div>
+
+  <script>
+    const form = document.getElementById("registrationForm");
+    const msg = document.getElementById("formMessage");
+
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      const studentName = document.getElementById("name").value.trim();
+      const course = document.getElementById("course").value;
+      msg.textContent = "Registration submitted for " + studentName + " (" + course + ")!";
+      msg.style.display = "block";
+      form.reset();
+    });
+  </script>
+</body>
+</html>

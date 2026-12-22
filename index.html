@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Development – Practical Lab Record</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background-color: #f1f5f9;
+      color: #1e293b;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0f172a, #1e3a8a);
+      color: #ffffff;
+      text-align: center;
+      padding: 44px 20px;
+    }
+
+    header h1 {
+      font-size: 2.1rem;
+      margin-bottom: 8px;
+    }
+
+    header p {
+      color: #dbeafe;
+      font-size: 1.02rem;
+    }
+
+    main {
+      max-width: 960px;
+      margin: 36px auto;
+      padding: 0 20px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background-color: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 12px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.1);
+    }
+
+    .tag {
+      display: inline-block;
+      align-self: flex-start;
+      background-color: #dbeafe;
+      color: #1e3a8a;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .card h2 {
+      font-size: 1.2rem;
+      color: #0f172a;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      color: #475569;
+      font-size: 0.95rem;
+      flex-grow: 1;
+      margin-bottom: 16px;
+    }
+
+    .card a {
+      display: inline-block;
+      text-align: center;
+      background-color: #0f766e;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 10px 14px;
+      border-radius: 8px;
+      transition: background-color 0.2s ease;
+    }
+
+    .card a:hover {
+      background-color: #115e59;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px 20px;
+      color: #64748b;
+      font-size: 0.9rem;
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Web Development &ndash; Practical Lab Record</h1>
+    <p>Tannu Priya &bull; B.Tech CSE (AI-ML) &bull; ERP: RU-26-01467</p>
+    <p style="font-size: 0.95rem; margin-top: 4px; color: #bfdbfe;">Rungta International Skills University</p>
+  </header>
+
+  <main>
+    <div class="grid">
+      <article class="card">
+        <span class="tag">Task 1 &bull; Basic HTML</span>
+        <h2>My Introduction Page</h2>
+        <p>Personal introduction with heading, photo, education &amp; hobbies lists, and GitHub/LinkedIn links.</p>
+        <a href="task1-basic-html/index.html">Open Task 1 &rarr;</a>
+      </article>
+
+      <article class="card">
+        <span class="tag">Task 2 &bull; Advanced HTML</span>
+        <h2>Student Registration Form</h2>
+        <p>Registration form with name, email, phone, DOB, gender radio buttons, course dropdown, submit button, and 3-student table.</p>
+        <a href="task2-registration-form/registration.html">Open Task 2 &rarr;</a>
+      </article>
+
+      <article class="card">
+        <span class="tag">Task 3 &bull; CSS</span>
+        <h2>My College Webpage</h2>
+        <p>College page with heading, navigation menu hover effect, welcome message, 3 styled course boxes, and multiple fonts.</p>
+        <a href="task3-college-webpage/index.html">Open Task 3 &rarr;</a>
+      </article>
+
+      <article class="card">
+        <span class="tag">Task 4 &bull; JavaScript</span>
+        <h2>Simple Calculator</h2>
+        <p>Calculator with two input boxes, four operation buttons (+, &minus;, &times;, &divide;), validation, and live result display.</p>
+        <a href="task4-simple-calculator/index.html">Open Task 4 &rarr;</a>
+      </article>
+
+      <article class="card">
+        <span class="tag">Task 5 &bull; Final Project</span>
+        <h2>Personal Portfolio Website</h2>
+        <p>Full portfolio website inside <code>portfolio/</code> with Home, About Me, Education, Skills, Projects, Contact, and JS interactivity.</p>
+        <a href="portfolio/index.html">Open Portfolio &rarr;</a>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <p>Web Development Practical Lab Record &bull; Tannu Priya (RU-26-01467) &bull; Rungta International Skills University</p>
+  </footer>
+
+</body>
+</html>
